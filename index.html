@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FRESH MART — Onlayn Oziq-Ovqat Marketi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="loader-box">
+      <div class="loader-leaf"><i class="fa-solid fa-leaf"></i></div>
+      <div class="loader-brand">FRESH <span>MART</span></div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="FRESH MART Bosh sahifa">
+        <span class="logo-badge"><i class="fa-solid fa-basket-shopping"></i></span>
+        <span class="logo-text">FRESH <strong>MART</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#home" class="nav-link active">HOME</a>
+        <a href="#shop" class="nav-link">SHOP</a>
+        <a href="#categories" class="nav-link">CATEGORIES</a>
+        <a href="#offers" class="nav-link">OFFERS</a>
+        <a href="#new-arrivals" class="nav-link">NEW ARRIVALS</a>
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="Qidiruv" title="Qidiruv">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button type="button" class="icon-btn" id="wishlistBtn" aria-label="Sevimlilar" title="Sevimlilar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+        <button type="button" class="icon-btn cart-btn" id="cartBtn" aria-label="Savatcha" title="Savatcha">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="badge-count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="profileBtn" aria-label="Profil va buyurtmalar" title="Profil">
+          <i class="fa-regular fa-user"></i>
+        </button>
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Menyu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container search-drawer-inner">
+        <div class="search-input-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Mahsulot nomini yozing (masalan: olma, banan, sut, pomidor, shokolad)..."
+            autocomplete="off"
+          />
+          <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Tozalash">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="search-quick-tags">
+          <span>Tezkor qidiruv:</span>
+          <button type="button" class="quick-tag" data-query="Olma">Olma</button>
+          <button type="button" class="quick-tag" data-query="Banan">Banan</button>
+          <button type="button" class="quick-tag" data-query="Pomidor">Pomidor</button>
+          <button type="button" class="quick-tag" data-query="Sut">Sut</button>
+          <button type="button" class="quick-tag" data-query="Shokolad">Shokolad</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg-blob blob-1"></div>
+    <div class="hero-bg-blob blob-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal-up">
+        <div class="hero-pill">
+          <i class="fa-solid fa-seedling"></i>
+          <span>Toshkent bo‘ylab tezkor onlayn supermarket</span>
+        </div>
+        <h1 class="hero-title">
+          Fresh Groceries,<br />
+          <span>Delivered to Your Door!</span>
+        </h1>
+        <p class="hero-subtitle">
+          Fresh and healthy products for your family. Har kuni yangi uzilgan meva-sabzavotlar, tabiiy sut mahsulotlari va sifatli oziq-ovqatlar to‘g‘ridan-to‘g‘ri eshigingizgacha.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#shop" class="btn btn-primary">
+            <span>SHOP NOW</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#categories" class="btn btn-secondary">
+            <span>EXPLORE PRODUCTS</span>
+            <i class="fa-solid fa-layer-group"></i>
+          </a>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-badge-card float-slow">
+            <div class="badge-icon green"><i class="fa-solid fa-check-circle"></i></div>
+            <div>
+              <strong>100% Fresh Products</strong>
+              <small>Kundalik yangi tanlov</small>
+            </div>
+          </div>
+          <div class="hero-badge-card float-delayed">
+            <div class="badge-icon mint"><i class="fa-solid fa-truck-fast"></i></div>
+            <div>
+              <strong>Free Delivery</strong>
+              <small>Qulay va tezkor yetkazish</small>
+            </div>
+          </div>
+          <div class="hero-badge-card float-slow">
+            <div class="badge-icon leaf"><i class="fa-solid fa-leaf"></i></div>
+            <div>
+              <strong>Natural Products</strong>
+              <small>Sof va ishonchli sifat</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-up">
+        <div class="hero-basket-frame">
+          <img
+            src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=80"
+            alt="Yangi meva va sabzavotlar savati"
+            class="hero-main-img floating-hero"
+          />
+          <div class="floating-produce chip-1">
+            <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=200&q=80" alt="Yangi olma" />
+            <div>
+              <strong>Yangi Olma</strong>
+              <span>15 000 so‘m/kg</span>
+            </div>
+          </div>
+          <div class="floating-produce chip-2">
+            <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=200&q=80" alt="Yangi pomidor" />
+            <div>
+              <strong>Daladan Pomidor</strong>
+              <span>18 000 so‘m/kg</span>
+            </div>
+          </div>
+          <div class="floating-produce chip-3">
+            <i class="fa-solid fa-shield-heart"></i>
+            <div>
+              <strong>4.9 ★ Reyting</strong>
+              <span>12 000+ mamnun xaridor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <span class="section-tag"><i class="fa-solid fa-grid-2"></i> KATEGORIYALAR</span>
+          <h2 class="section-title">Mahsulotlar Kategoriyalari</h2>
+          <p class="section-desc">Kategoriyani tanlang va faqat shu bo‘limdagi saralangan mahsulotlarni ko‘ring.</p>
+        </div>
+        <button type="button" class="btn btn-outline-green" id="resetCategoryBtn">
+          <i class="fa-solid fa-rotate-left"></i> Barcha kategoriyalar
+        </button>
+      </div>
+
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Offers Section (Chegirmalar) -->
+  <section class="section offers-section" id="offers">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <span class="section-tag offer-tag"><i class="fa-solid fa-percent"></i> MAXSUS TAKLIFLAR</span>
+          <h2 class="section-title">Chegirmadagi Mahsulotlar (OFFERS)</h2>
+          <p class="section-desc">Eng foydali chegirmalar — eski narxlar ustidan chizilgan, yangi narxlar yashil rangda.</p>
+        </div>
+        <a href="#shop" class="link-arrow" id="viewAllOffersLink">
+          Barcha chegirmalar <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="products-grid" id="offersGrid"></div>
+    </div>
+  </section>
+
+  <!-- Main Shop & Filter Section -->
+  <section class="section shop-section" id="shop">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <span class="section-tag"><i class="fa-solid fa-store"></i> TO‘LIQ KATALOG</span>
+          <h2 class="section-title" id="shopSectionTitle">Barcha Mahsulotlar</h2>
+          <p class="section-desc" id="shopResultCount">100+ xil yangi va sifatli mahsulotlar</p>
+        </div>
+      </div>
+
+      <!-- Filter & Sort Toolbar -->
+      <div class="filter-toolbar reveal-up" id="filterToolbar">
+        <div class="filter-pills" role="tablist" aria-label="Mahsulot filtrlari">
+          <button type="button" class="filter-pill active" data-filter="all">Barcha mahsulotlar</button>
+          <button type="button" class="filter-pill" data-filter="cheapest">Eng arzon mahsulotlar</button>
+          <button type="button" class="filter-pill" data-filter="expensive">Eng qimmat mahsulotlar</button>
+          <button type="button" class="filter-pill" data-filter="bestsellers">Eng ko‘p sotilganlar</button>
+          <button type="button" class="filter-pill" data-filter="discounted">Chegirmadagi mahsulotlar</button>
+          <button type="button" class="filter-pill" data-filter="new">Yangi mahsulotlar</button>
+        </div>
+
+        <div class="filter-right">
+          <div class="inline-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalogSearchInput" placeholder="Katalogdan qidirish..." />
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="Saralash">
+            <option value="default">Standart tartib</option>
+            <option value="price-asc">Narx: Arzondan qimmmatga</option>
+            <option value="price-desc">Narx: Qimmatdan arzonga</option>
+            <option value="rating-desc">Reyting bo‘yicha</option>
+            <option value="discount-desc">Eng katta chegirma</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid" id="shopGrid"></div>
+
+      <div class="empty-state hidden" id="emptyState">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <h3>Hech qanday mahsulot topilmadi</h3>
+        <p>Qidiruv so‘zini o‘zgartirib ko‘ring yoki filtrni tiklang.</p>
+        <button type="button" class="btn btn-primary" id="clearFiltersBtn">Filtrlarni tozalash</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals Section -->
+  <section class="section new-arrivals-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <span class="section-tag new-tag"><i class="fa-solid fa-sparkles"></i> YANGI KELGANLAR</span>
+          <h2 class="section-title">NEW ARRIVALS</h2>
+          <p class="section-desc">Do‘konimizga yaqinda kelib tushgan saralangan va yangi mahsulotlar.</p>
+        </div>
+      </div>
+      <div class="products-grid" id="newArrivalsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Best Sellers Section -->
+  <section class="section bestsellers-section" id="best-sellers">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div>
+          <span class="section-tag hot-tag"><i class="fa-solid fa-fire"></i> XIT MAHSULOTLAR</span>
+          <h2 class="section-title">BEST SELLERS — Eng Ko‘p Sotilganlar</h2>
+          <p class="section-desc">Xaridorlarimiz eng ko‘p tanlaydigan meva, sabzavot, ichimlik va oziq-ovqatlar.</p>
+        </div>
+      </div>
+      <div class="products-grid" id="bestSellersGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image-box reveal-up">
+        <img
+          src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1000&q=80"
+          alt="FRESH MART zamonaviy do‘koni"
+        />
+        <div class="about-stat-card">
+          <strong>100+</strong>
+          <span>Sifatli mahsulot turlari</span>
+        </div>
+      </div>
+      <div class="about-content reveal-up">
+        <span class="section-tag"><i class="fa-solid fa-award"></i> BIZ HAQIMIZDA</span>
+        <h2 class="section-title">FRESH MART — Oilangiz Uchun Ishonchli Tanlov</h2>
+        <p class="section-desc">
+          FRESH MART O‘zbekiston oilalari uchun yangi, tabiiy va hamyonbop oziq-ovqat mahsulotlarini qulay onlayn formatda yetkazib beradi. Har bir mahsulot sifat nazoratidan o‘tadi va ehtiyotkorlik bilan qadoqlanadi.
+        </p>
+        <div class="about-features">
+          <div class="about-feature">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <h4>Har kuni yangi mahsulotlar</h4>
+              <p>Mahalliy fermer xo‘jaliklari va ishonchli yetkazib beruvchilardan to‘g‘ridan-to‘g‘ri.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <h4>Tezkor va xavfsiz yetkazish</h4>
+              <p>Buyurtmalaringiz belgilangan vaqtda eshigingizgacha yetkazib beriladi.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <h4>Qulay to‘lov usullari</h4>
+              <p>Naqd pul orqali yoki mahsulotni qo‘lingizga olganda (yetkazib berishda) to‘lang.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal-up">
+        <span class="section-tag"><i class="fa-solid fa-headset"></i> ALOQA</span>
+        <h2 class="section-title">Biz Bilan Bog‘laning</h2>
+        <p class="section-desc">Savollaringiz, maxsus buyurtmalaringiz yoki takliflaringiz bo‘lsa, bizga yozing yoki qo‘ng‘iroq qiling.</p>
+        <div class="contact-cards">
+          <div class="contact-item">
+            <i class="fa-solid fa-phone-volume"></i>
+            <div>
+              <strong>Telefon</strong>
+              <span>+998 20 024 16 36</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <span>support@freshmart.uz</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Manzil</strong>
+              <span>Toshkent sh., Chilonzor tumani, Bunyodkor shoh ko‘chasi, 12</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal-up" id="contactForm">
+        <h3>Xabar yuborish</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactName">Ismingiz</label>
+            <input type="text" id="contactName" required placeholder="Ismingizni kiriting" />
+          </div>
+          <div class="form-group">
+            <label for="contactPhone">Telefon raqami</label>
+            <input type="tel" id="contactPhone" required placeholder="+998 90 123 45 67" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Xabaringiz</label>
+          <textarea id="contactMessage" rows="4" required placeholder="Savol yoki taklifingizni yozing..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-full">
+          <span>Xabarni yuborish</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <p class="form-feedback" id="contactFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="logo-badge"><i class="fa-solid fa-basket-shopping"></i></span>
+          <span class="logo-text">FRESH <strong>MART</strong></span>
+        </a>
+        <p>
+          O‘zbekiston uchun zamonaviy, tezkor va ishonchli onlayn oziq-ovqat marketi. Har kuni yangi mahsulotlar, halol narxlar va yuqori servis.
+        </p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://t.me" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Biz haqimizda</h4>
+        <ul>
+          <li><a href="#about">FRESH MART haqida</a></li>
+          <li><a href="#shop">Mahsulotlar katalogi</a></li>
+          <li><a href="#offers">Chegirmalar</a></li>
+          <li><a href="#new-arrivals">Yangi kelganlar</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Yetkazib berish va to‘lov</h4>
+        <ul>
+          <li><a href="#checkoutModalTrigger" id="footerCheckoutLink">Buyurtma berish (Checkout)</a></li>
+          <li><span>Naqd pul orqali to‘lash</span></li>
+          <li><span>Yetkazib berishda to‘lash</span></li>
+          <li><span>Har kuni 08:00 — 23:00 gacha</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa ma’lumotlari</h4>
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-phone"></i> +998 20 024 16 36 </li>
+          <li><i class="fa-solid fa-envelope"></i> support@freshmart.uz</li>
+          <li><i class="fa-solid fa-location-dot"></i> Toshkent sh., O‘zbekiston</li>
+          <li><i class="fa-brands fa-telegram"></i> @freshmart_uz</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="currentYear">2026</span> FRESH MART. Barcha huquqlar himoyalangan.</p>
+        <div class="payment-badges">
+          <span><i class="fa-solid fa-money-bill-wave"></i> Naqd pul</span>
+          <span><i class="fa-solid fa-truck"></i> Yetkazib berishda to‘lash</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savatcha">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <h3>Savatcha (<span id="drawerItemCount">0</span>)</h3>
+      </div>
+      <button type="button" class="close-drawer-btn" id="closeCartBtn" aria-label="Savatchani yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>Mahsulotlar soni:</span>
+        <strong id="cartTotalQty">0 dona</strong>
+      </div>
+      <div class="cart-summary-row total-row">
+        <span>Umumiy narx:</span>
+        <strong id="cartTotalPrice">0 so‘m</strong>
+      </div>
+      <div class="cart-actions">
+        <button type="button" class="btn btn-outline-danger" id="clearCartBtn">
+          <i class="fa-solid fa-trash"></i> Tozalash
+        </button>
+        <button type="button" class="btn btn-primary flex-1" id="openCheckoutBtn">
+          <span>Buyurtma berish</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutBackdrop"></div>
+  <div class="modal-dialog checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-header">
+      <div>
+        <span class="section-tag"><i class="fa-solid fa-bag-shopping"></i> RASMIYLASHTIRISH</span>
+        <h3 id="checkoutTitle">Buyurtma Berish (CHECKOUT)</h3>
+      </div>
+      <button type="button" class="close-modal-btn" id="closeCheckoutBtn" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <form id="checkoutForm" class="checkout-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Ism va familiya *</label>
+            <input type="text" id="fullName" required placeholder="Masalan: Azizbek Karimov" />
+          </div>
+          <div class="form-group">
+            <label for="phoneNumber">Telefon raqami *</label>
+            <input type="tel" id="phoneNumber" required placeholder="+998 90 123 45 67" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="region">Viloyat yoki shahar *</label>
+            <select id="region" required>
+              <option value="">Tanlang...</option>
+              <option value="Toshkent shahri">Toshkent shahri</option>
+              <option value="Toshkent viloyati">Toshkent viloyati</option>
+              <option value="Samarqand viloyati">Samarqand viloyati</option>
+              <option value="Buxoro viloyati">Buxoro viloyati</option>
+              <option value="Andijon viloyati">Andijon viloyati</option>
+              <option value="Farg‘ona viloyati">Farg‘ona viloyati</option>
+              <option value="Namangan viloyati">Namangan viloyati</option>
+              <option value="Qashqadaryo viloyati">Qashqadaryo viloyati</option>
+              <option value="Surxondaryo viloyati">Surxondaryo viloyati</option>
+              <option value="Xorazm viloyati">Xorazm viloyati</option>
+              <option value="Navoiy viloyati">Navoiy viloyati</option>
+              <option value="Jizzax viloyati">Jizzax viloyati</option>
+              <option value="Sirdaryo viloyati">Sirdaryo viloyati</option>
+              <option value="Qoraqalpog‘iston Respublikasi">Qoraqalpog‘iston Respublikasi</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="district">Tuman *</label>
+            <input type="text" id="district" required placeholder="Masalan: Chilonzor tumani" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="fullAddress">To‘liq manzil *</label>
+          <input type="text" id="fullAddress" required placeholder="Ko‘cha, uy raqami, xonadon, mo‘ljal" />
+        </div>
+
+        <div class="form-group">
+          <label for="orderNote">Qo‘shimcha izoh</label>
+          <textarea id="orderNote" rows="2" placeholder="Kuryer uchun izoh (ixtiyoriy)..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>To‘lov turi *</label>
+          <div class="payment-options">
+            <label class="payment-card active">
+              <input type="radio" name="paymentMethod" value="Naqd pul" checked />
+              <i class="fa-solid fa-money-bill-1-wave"></i>
+              <span>Naqd pul</span>
+            </label>
+            <label class="payment-card">
+              <input type="radio" name="paymentMethod" value="Yetkazib berishda to‘lash" />
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+              <span>Yetkazib berishda to‘lash</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="checkout-summary-box" id="checkoutSummaryBox"></div>
+
+        <button type="submit" class="btn btn-primary w-full btn-lg" id="submitOrderBtn">
+          <span>Buyurtmani tasdiqlash</span>
+          <i class="fa-solid fa-check-circle"></i>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Wishlist / Profile Modal -->
+  <div class="modal-backdrop" id="infoModalBackdrop"></div>
+  <div class="modal-dialog info-modal" id="infoModal" role="dialog" aria-modal="true">
+    <div class="modal-header">
+      <h3 id="infoModalTitle">Sevimlilar</h3>
+      <button type="button" class="close-modal-btn" id="closeInfoModalBtn" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="modal-body" id="infoModalBody"></div>
+  </div>
+
+  <!-- Order Success Modal -->
+  <div class="modal-backdrop" id="successBackdrop"></div>
+  <div class="modal-dialog success-modal" id="successModal" role="dialog" aria-modal="true">
+    <div class="success-icon-wrap">
+      <i class="fa-solid fa-circle-check"></i>
+    </div>
+    <h3>Buyurtmangiz qabul qilindi!</h3>
+    <p>Buyurtma ma’lumotlari muvaffaqiyatli ro‘yxatga olindi va LocalStorage’da saqlandi. Operatorimiz tez orada bog‘lanadi.</p>
+    <div class="success-order-details" id="successOrderDetails"></div>
+    <button type="button" class="btn btn-primary w-full" id="closeSuccessBtn">
+      <span>Xaridni davom ettirish</span>
+    </button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
